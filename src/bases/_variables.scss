@@ -1,0 +1,28 @@
+$colors: (
+  neutral: (
+    100: #fff,
+    200: #ADADAD,
+    500: #3A3A3A,
+    900: #1f3049,
+  ),
+  primary: (
+    400: #0066ff,
+    100: #5ACFF1,
+  ),
+);
+
+$weights: (400, 700);
+
+$fontSizes: (
+  900: 60px,
+  800: 48px,
+  700: 27px,
+  600: 24px,
+  400: 18px,
+);
+
+$sizes: (2, 4, 8, 12, 16, 20, 24, 32, 36);
+
+$fonts: (
+  sans: "'Open Sans', sans-serif;",
+);
